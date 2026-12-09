@@ -1,4 +1,4 @@
-### 🌊 [Guardianes del Río](Home)
+### [Guardianes del Río](Home)
 
 **El proyecto**
 1. [Introducción](Introducción)
