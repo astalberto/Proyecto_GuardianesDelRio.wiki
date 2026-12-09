@@ -1,4 +1,4 @@
-# 🌊 Guardianes del Río
+# Guardianes del Río
 
 > **App móvil informativa y de reportes ciudadanos sobre los ríos de Loja, Ecuador.**
 > Conocer el Malacatos, el Zamora y el Jipiro, aprender jugando y avisar lo que se ve en el río, desde un lugar seguro.
