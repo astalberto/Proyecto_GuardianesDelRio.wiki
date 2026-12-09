@@ -1,0 +1,1 @@
+**Guardianes del Río** · Aplicaciones Móviles · Loja, Ecuador · 2026 · Alberto, Cody y Josué · El detalle técnico y su estado vivo están en [`docs/`](https://github.com/astalberto/Proyecto_GuardianesDelRio/tree/main/docs).
