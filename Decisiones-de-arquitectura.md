@@ -12,10 +12,10 @@ Sirve para que cualquiera entienda **por qué** el código es como es. Un ADR no
 
 ## Las cifras
 
-| 36 ADR | 10 aceptadas por el grupo | 1 aceptada por su dueño | 25 propuestas |
+| 39 ADR | 10 aceptadas por el grupo | 1 aceptada por su dueño | 28 propuestas |
 |:---:|:---:|:---:|:---:|
 
-Van numeradas de la 0001 a la 0038. La 0010 no se usa (era para D3, que se descartó) y la 0014 está reservada. Las propuestas ya están en el código y esperan la aprobación formal de los tres.
+Van numeradas de la 0001 a la 0041. La 0010 no se usa (era para D3, que se descartó) y la 0014 está reservada. Las propuestas ya están en el código y esperan la aprobación formal de los tres.
 
 ## Las decisiones, por tema
 
@@ -41,6 +41,7 @@ Van numeradas de la 0001 a la 0038. La 0010 no se usa (era para D3, que se desca
 | 0020 | Sesión con Firebase Auth y **dos modos**: local y servidor | Propuesta |
 | 0021 | El contenido en Firestore con la forma de la app, y el empaquetado de respaldo | Propuesta |
 | 0037 | **Reorganización de la información:** Reportar al centro y alertas en `core/` | Propuesta |
+| 0041 | **Los ríos hoy en Inicio** y listas compactas con el avance | Propuesta |
 
 ### 💧 Gotas XP y progreso
 | ADR | Decisión | Estado |
@@ -81,6 +82,8 @@ Van numeradas de la 0001 a la 0038. La 0010 no se usa (era para D3, que se desca
 | 0031 | Alertas de crecida con el pronóstico de **GEOGLOWS** | Propuesta |
 | 0032 | Advertencias oficiales del **INAMHI** (CAP) | Propuesta |
 | 0033 | Fotos de los ríos con licencia libre, empaquetadas | Propuesta |
+| 0039 | **Caudal estimado** de los ríos en Eco-Datos (`riverFlows`) | Propuesta |
+| 0040 | **Un río por tarjeta** y alertas de crecida sin backend | Propuesta |
 
 ### 🔲 Pendiente de decidir
 | ADR | Decisión | Estado |
@@ -94,6 +97,7 @@ Van numeradas de la 0001 a la 0038. La 0010 no se usa (era para D3, que se desca
 3. **ADR-0026 (el público).** El proyecto pasó de una app infantil a una plataforma de reportes para jóvenes y público general. Cambiaron las cuentas, el tono y el checklist.
 4. **ADR-0020 (dos modos).** La app funciona completa sin backend, lo que permitió avanzar en paralelo y hacer demos.
 5. **ADR-0037 (la información).** Reorganizó la navegación alrededor de reportar, que es la acción principal.
+6. **ADR-0039 (el caudal estimado).** Eco-Datos dejó de decir "Pronto" y pasó a mostrar cómo está cada río, con un dato que la app siempre presenta como estimado.
 
 > El índice con fechas y reemplazos: [docs/adr/README.md](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/README.md).
 

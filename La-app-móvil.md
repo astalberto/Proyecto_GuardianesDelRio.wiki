@@ -16,8 +16,8 @@ Cada pantalla pertenece a **una sola sección**, y las rutas son jerárquicas y 
 flowchart TB
     B["/bienvenida<br/>Entrar · Crear cuenta · Google · Invitado"] --> I
     subgraph I["🏠 Inicio"]
-        I1["Tablero: nivel, misión del día y río destacado"]
-        I2["Eco-Datos: alertas y estado de cada río"]
+        I1["Tablero: nivel, los ríos hoy, misión del día y río destacado"]
+        I2["Eco-Datos: caudal de cada río, alertas y periódico"]
         I3["Lecciones por zona → trivia → resultado"]
     end
     subgraph M["🗺️ Mapa"]
@@ -44,9 +44,13 @@ flowchart TB
 ## Lo que se puede hacer
 
 ### 🏠 Inicio
-- **El tablero:** nivel actual, Gotas XP, la misión del día y un río destacado.
-- **Eco-Datos:** las alertas de crecida de los últimos 7 días con "Qué hacer", los sensores (marcados "Pronto") y lo que documenta el periódico. Cada río tiene un estado (*Estable*, *Atención* o *Necesita cuidado*) con su regla visible.
-- **Lecciones:** 14 lecciones agrupadas por zona (Sur, Centro y Norte), sembradas desde el periódico. Cada paso cita su fuente, y al final hay una trivia.
+- **El tablero:** nivel actual, Gotas XP, **los ríos hoy** (el caudal de cada río y su peligro, que abren Eco-Datos), la misión del día y un río destacado.
+- **Eco-Datos** ([ADR-0039](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0039-caudal-estimado-en-eco-datos.md), [ADR-0040](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0040-un-rio-por-tarjeta-y-alertas-de-crecida-sin-backend.md) y [ADR-0041](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0041-los-rios-hoy-en-inicio-y-listas-compactas.md)):
+  - **Los ríos hoy:** un carrusel con una tarjeta por río, con su foto, el caudal estimado de ahora y qué tan peligroso está ("Sin crecida prevista", "Peligro moderado" o "Peligro alto"). Debajo, cada tramo del río elegido, con una escala de peligro y el pronóstico de los próximos 3 días.
+  - **Las alertas de crecida** de los últimos 7 días, con "Qué hacer". Si hay una vigente, van primero.
+  - **Los sensores:** quién mide los ríos (la red HydroMet de la UNL) y que la app todavía no recibe esas lecturas.
+  - **Lo que documenta el periódico:** cada río tiene un estado (*Estable*, *Atención* o *Necesita cuidado*) con su regla visible.
+- **Lecciones:** 14 lecciones agrupadas por zona (Sur, Centro y Norte), sembradas desde el periódico. Cada paso cita su fuente, y al final hay una trivia. Arriba, "Tu avance" dice cuántas terminaste.
 
 ### 🗺️ Mapa
 - El **mapa con Mapbox** de los ríos Malacatos, Zamora y Jipiro, con sus 13 sectores.
@@ -74,7 +78,9 @@ flowchart TB
 
 **Juegos del periódico,** por zona: 5 para jugar (dos sopas de letras, un crucigrama, una trivia y un verdadero o falso) y 4 para leer (un cómic, relatos nocturnos, un chiste y un "¿Sabías que…?").
 
-**Misiones:** 14 misiones diarias, semanales y especiales que dan Gotas XP extra.
+Cada reto va en una fila con su tipo, su dificultad y sus Gotas XP.
+
+**Misiones:** 14 misiones diarias, semanales y especiales que dan Gotas XP extra. Arriba van la del día y la semanal, y debajo las especiales, con cuántas se cumplieron.
 
 ### 👤 Perfil
 - **Gotas XP y los 10 niveles del río**, de *Gota* a *Leyenda del río* ([ADR-0036](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0036-niveles-del-rio-y-tope-diario-de-lo-repetible.md)), y **8 insignias**.

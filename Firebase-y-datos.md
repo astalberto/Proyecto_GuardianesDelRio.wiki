@@ -26,6 +26,7 @@ flowchart TB
     subgraph Publico["Público con sesión, sin datos personales"]
         PR["publicReports/<br/>categoría, sector, estado, fecha"]
         A["alerts/<br/>alertas de crecida"]
+        RF["riverFlows/<br/>caudal estimado de cada tramo"]
     end
     subgraph Privado["Solo el backend"]
         PE["progress_events/<br/>eventos idempotentes"]
@@ -42,6 +43,7 @@ flowchart TB
 | `reports` | Reportes con su historial | Solo su autor | Solo el backend |
 | `publicReports` | Lo mínimo de un reporte aprobado, **sin autor, descripción ni foto** | Cualquiera con sesión | Solo el backend al moderar |
 | `alerts` | Alertas de crecida, sin datos personales | Cualquiera con sesión | El cron |
+| `riverFlows` | El último pronóstico de caudal de cada tramo, con sus umbrales ([ADR-0039](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0039-caudal-estimado-en-eco-datos.md)) | Cualquiera con sesión | El cron, en la misma pasada que las alertas |
 | `config` | Umbrales de crecida | Nadie desde la app | El seed |
 
 Detalle de cada entidad: [DATA_MODEL.md](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/architecture/DATA_MODEL.md).
@@ -54,7 +56,7 @@ Detalle de cada entidad: [DATA_MODEL.md](https://github.com/astalberto/Proyecto_
 2. **Cada uno lee solo lo suyo.** `users`, `progress` y `reports` exigen que el `uid` sea el de la sesión.
 3. **Lo que no se nombra está prohibido:** `match /{document=**} { allow read, write: if false; }`.
 
-Las reglas tienen **41 pruebas** contra el emulador (`firebase/tests/`), con `@firebase/rules-unit-testing`.
+Las reglas tienen **44 pruebas** contra el emulador (`firebase/tests/`), con `@firebase/rules-unit-testing`.
 
 ## Authentication
 

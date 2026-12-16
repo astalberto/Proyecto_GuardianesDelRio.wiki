@@ -88,6 +88,7 @@ flowchart TB
 | Crear un reporte | **`POST /reports/new`** | Validación, alias y moderación en el servidor |
 | Moderar, administrar o cambiar roles | **`/admin/...`** | Solo con el rol `admin`, verificado en el servidor |
 | Alertas de crecida | **Cron de GitHub Actions** → Firestore + FCM | Spark no tiene funciones programadas |
+| Caudal estimado de los ríos | El mismo cron lo guarda en `riverFlows/`. En el modo local, la app lo pide a GEOGLOWS | Sin backend no hay quien lo guarde: es la única API externa que llama la app ([ADR-0039](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0039-caudal-estimado-en-eco-datos.md)) |
 
 ## Tres flujos clave
 
@@ -134,6 +135,7 @@ Reenviar un evento, por un reintento sin conexión o un doble toque, **es inocuo
 | Contenido | Empaquetado en `assets/content/` | Firestore, con lo empaquetado de respaldo |
 | Gotas XP | Simuladas con las reglas de `gamification.json` | Calculadas por la API (`POST /events`) |
 | Reportes | Guardados en el teléfono | `POST /reports/new`, con moderación |
+| Caudal y alertas | La app consulta GEOGLOWS y calcula las alertas con la regla del backend, con la app abierta ([ADR-0040](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0040-un-rio-por-tarjeta-y-alertas-de-crecida-sin-backend.md)) | `riverFlows/` y `alerts/`, que escribe el cron, y el push |
 | Para qué | Desarrollar y hacer demos sin backend | El producto real |
 
 Decisión: [ADR-0020](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0020-sesion-con-firebase-auth-y-modos-local-y-servidor.md). Las pantallas no saben en qué modo están: solo cambia qué implementación del repositorio entrega el provider.

@@ -4,12 +4,12 @@
 
 | Batería | Pruebas | Herramienta |
 |---|---:|---|
-| App (Flutter) | **586** | `flutter test` + `mocktail` + `fake_cloud_firestore` |
-| Backend (Python) | **608** | `pytest`, y 19 más que corren solo con los emuladores |
-| Reglas de Firestore | **41** | `@firebase/rules-unit-testing` contra el emulador |
-| **Total** | **1.235** | |
+| App (Flutter) | **669** | `flutter test` + `mocktail` + `fake_cloud_firestore` |
+| Backend (Python) | **621** | `pytest`, y 20 más que corren solo con los emuladores |
+| Reglas de Firestore | **44** | `@firebase/rules-unit-testing` contra el emulador |
+| **Total** | **1.334** | |
 
-Conteo del 9 de diciembre de 2026, sobre la rama de la revisión integral. En `main` (hasta #37) son 574 y 607. Más de **80 archivos de prueba** en la app y **26** en el backend. `flutter analyze` y `ruff check` dan **cero advertencias**.
+Conteo del 15 de diciembre de 2026, sobre `main` hasta #41; las de reglas son del 12 de diciembre. Hay **88 archivos de prueba** en la app y **26** en el backend. `flutter analyze` y `ruff check` dan **cero advertencias**.
 
 ## Qué se prueba en cada capa
 
@@ -48,7 +48,8 @@ flowchart TB
 - **El contenido se puede jugar.** Una prueba juega cada actividad del contenido real hasta el final.
 - **El contenido está al día.** `export_app_content.py --check` falla si `assets/content/` no coincide con los seeds.
 - **Composición.** Una prueba verifica qué implementación elige cada modo: el progreso del servidor solo con la API y Firebase, y el simulado si falta cualquiera de los dos.
-- **Datos reales de afuera.** Las alertas se prueban con respuestas guardadas de GEOGLOWS y feeds CAP reales del INAMHI (moderada, severa y extrema).
+- **Datos reales de afuera.** Las alertas y el caudal se prueban con respuestas guardadas de GEOGLOWS y feeds CAP reales del INAMHI (moderada, severa y extrema). La app y el backend prueban la misma respuesta real de GEOGLOWS.
+- **La misma regla en los dos lados.** En el modo local, la app calcula las alertas con la regla del backend. La fijan pruebas en los dos: `test_flood_watch.py` y `flood_alerts_test.dart`.
 
 ## Prueba primero cuando hay un error
 
@@ -57,13 +58,15 @@ En la revisión integral, cada error se demostró **con una prueba que fallaba a
 - el alias propuesto con una palabra bloqueada;
 - el conteo de "Del periódico".
 
+Lo mismo en la UI para el público (#40 y #41): el emulador mostró que la cabecera cortaba el nombre de la app con el texto al 130 %. Una prueba que recorre anchos cerca del límite falló primero y pasó con el arreglo.
+
 ## Revisión visual con capturas
 
-Para los cambios de UI, se generan capturas de las pantallas reales **a 360 de ancho y con el texto al 130 %**. Así se revisan los desbordes y los cortes sin depender de un teléfono, y quedan en la [Trazabilidad](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/TRAZABILIDAD.md) como evidencia. El teléfono físico sigue siendo la prueba final de rendimiento y gestos.
+Para los cambios de UI, se generan capturas de las pantallas reales **a 360 de ancho y con el texto al 130 %**. Así se revisan los desbordes y los cortes sin depender de un teléfono, y quedan en la [Trazabilidad](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/TRAZABILIDAD.md) como evidencia. Desde #39 también se prueba en el emulador de Android con datos reales, leyendo los textos del árbol de accesibilidad. El teléfono físico sigue siendo la prueba final de rendimiento y gestos.
 
 ## Revisión de la arquitectura
 
-Las reglas de imports (1, 3 y 4) se revisan leyendo los imports: ningún ViewModel importa Firebase, ninguna feature importa otra y los SDK solo están en `data/`. La revisión integral lo comprobó con un script sobre todo `lib/` y dejó **cero violaciones**.
+Las reglas de imports (1, 3 y 4) se revisan leyendo los imports: ningún ViewModel importa Firebase, ninguna feature importa otra y los SDK solo están en `data/`. La revisión integral lo comprobó con un script sobre todo `lib/` y dejó **cero violaciones**. El mismo script se volvió a correr en #39 y en #40.
 
 ## Integración continua y despliegue
 

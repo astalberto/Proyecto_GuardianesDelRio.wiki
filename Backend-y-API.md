@@ -79,12 +79,15 @@ sequenceDiagram
     GH->>S: ejecuta con la service account
     S->>G: pronóstico de caudal por río
     S->>I: advertencias oficiales
+    S->>FS: guarda el caudal de cada tramo (riverFlows)
     S->>FS: crea la alerta (idempotente por día)
     S->>FCM: push al tema de la zona
 ```
 
-- **GEOGLOWS** da el pronóstico de caudal. Hay *vigilancia* si llega al caudal de una crecida de cada 2 años y *advertencia* si llega al de una de cada 5. Los umbrales son datos en `config/flood_watch` ([ADR-0031](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0031-alertas-de-crecida-con-el-pronostico-de-geoglows.md)).
+- **GEOGLOWS** da el pronóstico de caudal. Hay *vigilancia* si llega al caudal de una crecida de cada 2 años y *advertencia* si llega al de una de cada 5. La app las dice en palabras: "peligro moderado" y "peligro alto" ([ADR-0040](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0040-un-rio-por-tarjeta-y-alertas-de-crecida-sin-backend.md)). Los umbrales son datos en `config/flood_watch` ([ADR-0031](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0031-alertas-de-crecida-con-el-pronostico-de-geoglows.md)).
 - **INAMHI** da las advertencias oficiales del Ecuador en formato CAP ([ADR-0032](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0032-advertencias-oficiales-del-inamhi-en-cap.md)).
+- **La misma pasada guarda el caudal** de los 5 tramos en `riverFlows/`, que Inicio y Eco-Datos muestran como "Estimado" ([ADR-0039](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0039-caudal-estimado-en-eco-datos.md)). Si guardarlo falla, la alerta igual se crea.
+- **El push dice** el río, qué tan peligroso está, el caudal máximo pronosticado y su hora.
 - El aviso va a un **tema por zona** (`flood-alerts-sur`, `-centro` y `-norte`), que el usuario elige en Perfil.
 - Mientras la API no esté en Render, el cron corre el script directamente con el Admin SDK. Cuando esté, puede llamar a `POST /notify/flood-check`.
 

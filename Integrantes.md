@@ -51,11 +51,13 @@ PR en `main`: #1 (Firebase, seeds y reglas), #15, #21, #27 y #28.
 - **Zona de juegos completa** (#14) y después **Retos de concientización** para jóvenes y adultos (D11, [ADR-0028](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0028-retos-de-concientizacion-para-jovenes-y-adultos.md), #19): "¿Esto se reporta?", "Mitos y datos", "¿Cuánto crees?" y el Limpiador de Ríos con contrarreloj.
 - **Niveles del río** y tope diario de lo repetible (ADR-0036, #33).
 - **Retos ambientales y fuentes oficiales** ([ADR-0038](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0038-retos-ambientales-y-fuentes-oficiales.md), #37): "Destapa el puente", "Antes de que llegue al río" y "Ribera viva", con datos del Ministerio del Ambiente y del INEC.
-- **Revisión de toda la app** (PR `feature/app-revision-integral`): corrige 5 errores, limpia la arquitectura y arregla la UI con el texto grande.
+- **Revisión de toda la app** (#38): corrige 5 errores, limpia la arquitectura y arregla la UI con el texto grande.
+- **Caudal estimado de los ríos** en Eco-Datos ([ADR-0039](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0039-caudal-estimado-en-eco-datos.md) y [ADR-0040](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0040-un-rio-por-tarjeta-y-alertas-de-crecida-sin-backend.md), #39): un río por tarjeta, con su caudal y qué tan peligroso está, y las alertas de crecida también en el modo local. Es parte de `water_quality`, el módulo de Cody, y espera su revisión.
+- **UI pensada para el público** ([ADR-0041](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0041-los-rios-hoy-en-inicio-y-listas-compactas.md), #40 y #41): "Los ríos hoy" en Inicio, listas compactas con el avance de cada uno y "Gotas XP" en la cabecera.
 
-PR en `main`: #2 y #3 (navegación y contratos), #14, #19, #22, #33 y #37.
+PR en `main`: #2 y #3 (navegación y contratos), #14, #19, #22, #33 y #37 a #41.
 
-> Las listas de PR salen del historial de git: el autor de los commits de cada PR en `main`. Varias entregas se hicieron en conjunto y pasaron por la revisión de los demás. El detalle de cada cambio está en [Trabajo realizado](Trabajo-realizado).
+> Actualizado al 15 de diciembre de 2026. Las listas de PR salen del historial de git: el autor de los commits de cada PR en `main`. Varias entregas se hicieron en conjunto y pasaron por la revisión de los demás. El detalle de cada cambio está en [Trabajo realizado](Trabajo-realizado).
 
 ---
 

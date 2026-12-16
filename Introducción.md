@@ -24,7 +24,7 @@ Esa información existe, pero está en un periódico académico que pocos jóven
 | 📚 **Aprender** | Entender por qué pasa lo que pasa | 14 lecciones cortas (una por sector y una de toda la ciudad), cada una con su trivia |
 | 🎮 **Jugar** | Practicar con retos de concientización | 12 retos: sopas de letras, crucigrama, "¿Esto se reporta?", "Mitos y datos", el Limpiador de Ríos, "Destapa el puente"… |
 | 📣 **Reportar** | Avisar lo que ve en el río | Reporte por categoría y sector, con foto, seguimiento de su estado y moderación antes de mostrarlo en el mapa |
-| 🔔 **Protegerse** | Saber si el río va a crecer | Alertas de crecida con el pronóstico de GEOGLOWS y las advertencias oficiales del INAMHI, por zona |
+| 🔔 **Protegerse** | Saber si el río va a crecer | El caudal estimado de cada río y qué tan peligroso está, y alertas de crecida con el pronóstico de GEOGLOWS y las advertencias oficiales del INAMHI, por zona |
 | 💧 **Participar** | Sentir que su aporte cuenta | *Gotas XP*, 10 niveles del río, insignias y misiones diarias, semanales y especiales |
 
 ## Para quién
@@ -32,7 +32,7 @@ Esa información existe, pero está en un periódico académico que pocos jóven
 En noviembre de 2026 el equipo **dejó atrás el enfoque infantil** del primer plan ([ADR-0026](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0026-plataforma-de-reportes-para-jovenes-con-cuentas-propias-y-google.md)). La app quedó para dos públicos:
 
 - **Jóvenes de 13 a 17 años:** buscan reto, autonomía y sentirse útiles. Para ellos están los reportes, las misiones y los retos.
-- **Jóvenes adultos y adultos** (vecinos, estudiantes y docentes): buscan datos con contexto y seguimiento. Para ellos están las fichas, Eco-Datos y el seguimiento de sus reportes.
+- **Jóvenes adultos y adultos** (vecinos, estudiantes y docentes): buscan datos con contexto y seguimiento. Para ellos están las fichas, el estado de los ríos en Inicio y en Eco-Datos, y el seguimiento de sus reportes.
 
 Sin cuenta se puede explorar todo lo informativo. Para reportar, jugar y ganar Gotas XP hace falta una cuenta (correo verificado o Google).
 

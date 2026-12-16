@@ -43,9 +43,9 @@ flowchart LR
 Todo está prohibido salvo lo que se permite explícitamente. Cada uno lee solo lo suyo y nadie escribe desde la app. Ver [Firebase y datos](Firebase-y-datos).
 
 ### Datos de afuera como entrada no confiable
-- **GEOGLOWS:** el backend valida fechas, rangos y unidades. Un dato inválido nunca produce una alerta.
+- **GEOGLOWS:** el backend valida fechas, rangos y unidades, y en el modo local la app hace lo mismo. Un dato inválido nunca produce una alerta. La petición de la app no lleva clave ni ningún dato de la persona.
 - **INAMHI (CAP, XML):** el lector rechaza DTD y entidades (contra XXE), limita el tamaño, no sigue redirecciones y valida el formato CAP 1.2.
-- La app dice siempre si una alerta es **«Oficial · INAMHI»** o un **«Pronóstico»**, y remite al ECU 911.
+- La app dice siempre si una alerta es **«Oficial · INAMHI»** o un **«Pronóstico»**, y remite al ECU 911. El caudal lleva siempre **«Estimado»**.
 
 ### Secretos fuera del código
 

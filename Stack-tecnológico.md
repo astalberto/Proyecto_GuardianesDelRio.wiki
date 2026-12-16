@@ -68,7 +68,7 @@ flowchart LR
 | **Render** | Hosting de la API en Docker | Plan gratuito; cambiar de proveedor es solo un cambio de despliegue |
 | **Cloudinary** | Fotos de los reportes | Reemplaza a Firebase Storage ([ADR-0008](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0008-cloudinary-en-lugar-de-firebase-storage.md)) |
 | **Mapbox** | Mapas y estilos | Plan gratuito y buen soporte de Flutter |
-| **GEOGLOWS** | Pronóstico de caudal de los ríos | Abierto y sin clave ([ADR-0031](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0031-alertas-de-crecida-con-el-pronostico-de-geoglows.md)) |
+| **GEOGLOWS** | Pronóstico de caudal de los ríos, para las alertas y el caudal estimado de Eco-Datos | Abierto y sin clave ([ADR-0031](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0031-alertas-de-crecida-con-el-pronostico-de-geoglows.md)) |
 | **INAMHI (CAP)** | Advertencias oficiales del Ecuador | La fuente oficial ([ADR-0032](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0032-advertencias-oficiales-del-inamhi-en-cap.md)) |
 | **GitHub Actions** | El cron de las alertas de crecida, cada 3 horas | Gratuito y sin servidor propio |
 

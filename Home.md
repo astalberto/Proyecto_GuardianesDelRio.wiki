@@ -5,7 +5,7 @@
 
 **Aplicaciones Móviles · Séptimo ciclo · 2026** · Nace del periódico del *Taller de Proyectos Urbano Arquitectónicos II*.
 
-| 3 ríos | 13 sectores | 14 lecciones | 12 juegos y retos | 36 decisiones (ADR) | +1.200 pruebas automáticas |
+| 3 ríos | 13 sectores | 14 lecciones | 12 juegos y retos | 39 decisiones (ADR) | +1.300 pruebas automáticas |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 ---
@@ -29,8 +29,8 @@ Esta wiki se lee como una presentación, de arriba abajo. Cada página es un tem
 | 11 | [Diseño y accesibilidad](Diseño-y-accesibilidad) | El estándar de diseño y el checklist |
 | 12 | [Seguridad y privacidad](Seguridad-y-privacidad) | Menores de edad, LOPDP y reglas deny-by-default |
 | 13 | [Calidad y pruebas](Calidad-y-pruebas) | Cómo se prueba cada capa |
-| 14 | [Decisiones de arquitectura](Decisiones-de-arquitectura) | Las 36 ADR del proyecto, por tema |
-| 15 | [Trabajo realizado](Trabajo-realizado) | Cronología: de la idea al cierre del MVP, PR por PR |
+| 14 | [Decisiones de arquitectura](Decisiones-de-arquitectura) | Las 39 ADR del proyecto, por tema |
+| 15 | [Trabajo realizado](Trabajo-realizado) | Cronología: de la idea al cierre del MVP y lo que vino después, PR por PR |
 | 16 | [Estado y próximos pasos](Estado-y-próximos-pasos) | Qué está hecho, qué falta y qué se aprendió |
 | 17 | [Cómo ejecutar](Cómo-ejecutar) | Correr la app, el backend y los emuladores |
 
@@ -39,7 +39,7 @@ Esta wiki se lee como una presentación, de arriba abajo. Cada página es un tem
 ## En una frase
 
 **Guardianes del Río** junta tres cosas:
-- **información ambiental real** sobre los ríos y sus barrios;
+- **información ambiental real** sobre los ríos y sus barrios, con el caudal estimado de cada río;
 - **aprendizaje con juegos** (lecciones, trivias y retos que dan *Gotas XP*);
 - **participación ciudadana** (reportes moderados y alertas de crecida).
 

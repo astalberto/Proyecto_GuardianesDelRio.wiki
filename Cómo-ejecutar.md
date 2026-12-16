@@ -103,7 +103,7 @@ En el modo local no hay cuentas: todo queda en el teléfono y nada pide iniciar 
 
 1. `flutter run`.
 2. **Bienvenida** → entrar → **Mapa** → un sector → su ficha.
-3. **Inicio** → Eco-Datos → el estado de cada río.
+3. **Inicio** → "Los ríos hoy" → un río → Eco-Datos, con su caudal y su peligro. Necesita internet: el modo local consulta GEOGLOWS.
 4. **Retos** → "Destapa el puente" → ver las Gotas XP y el nivel en **Perfil**.
 5. **Reportar** → un reporte con categoría y sector → **Mis reportes**.
 

@@ -14,8 +14,8 @@ Desarrollar una **aplicación móvil informativa y de reportes ciudadanos** sobr
 | 4 | Ofrecer **retos de concientización** con datos verificables | RF-06 | ✅ 12 retos: 5 del periódico y 7 propios, con fuentes oficiales |
 | 5 | Permitir **reportar** problemas del río, con moderación y seguimiento | RF-07 | ✅ Reporte con categoría, sector y foto; historial de estados, aviso push y capa de aprobados en el mapa |
 | 6 | Motivar con **gamificación** que no se pueda trampear | RF-08 | ✅ Gotas XP, 10 niveles, insignias, misiones y racha, calculados en el servidor |
-| 7 | **Avisar crecidas** a quien vive cerca del río | RF-10 | ✅ Alertas de GEOGLOWS e INAMHI por zona, cada 3 horas |
-| 8 | Mostrar el **estado del agua** con su fuente | RF-05 | 🟡 Indicadores editoriales del periódico; los sensores esperan un proveedor real |
+| 7 | **Avisar crecidas** a quien vive cerca del río | RF-10 | ✅ Alertas de GEOGLOWS e INAMHI por zona, cada 3 horas, que dicen el río y qué tan peligroso está |
+| 8 | Mostrar el **estado del agua** con su fuente | RF-05 | 🟡 El caudal estimado de cada río (de un modelo, siempre marcado "Estimado") e indicadores del periódico; los sensores y la calidad del agua esperan un proveedor real |
 | 9 | Proteger los datos de los **menores de edad** | RNF-07 | ✅ Solo alias, nada público sin moderación y borrado total de la cuenta |
 
 ## Objetivo pedagógico
@@ -44,7 +44,7 @@ Cada tema difícil (inseguridad, contaminación, inundaciones) se cuenta como **
 |---|---|
 | Ranking (D12) | Solo si hace falta: protege la privacidad de los adolescentes |
 | Tótems QR (D1) | Hay que fabricarlos e instalarlos; queda la propuesta [ADR-0009](https://github.com/astalberto/Proyecto_GuardianesDelRio/blob/main/docs/adr/0009-totems-qr.md) |
-| Sensores de calidad del agua (D5) | No hay un proveedor real confirmado |
+| Sensores y calidad del agua (D5) | No hay un proveedor real confirmado. Se pedirá acceso a los sensores de HydroMet (UNL) |
 | Compartir en redes (RF-11) | Segunda fase |
 | Publicidad, chat y rastreo | La app **nunca** los tendrá |
 

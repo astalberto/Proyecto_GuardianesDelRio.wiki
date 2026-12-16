@@ -36,7 +36,7 @@ Proyecto_GuardianesDelRio/
 |---|---|
 | `config/` | `AppConfig` (modo y URL de la API) y `Env`, generada por `envied` |
 | `domain/` | Entidades compartidas (`AppUser`, `ProgressEvent`, ríos y sectores), contratos y casos de uso de la sesión y la cuenta |
-| `data/` | Implementaciones: Firebase, `ApiClient`, la **cola de eventos sin conexión**, el progreso simulado y el real, el contenido y las alertas |
+| `data/` | Implementaciones: Firebase, `ApiClient`, la **cola de eventos sin conexión**, el progreso simulado y el real, el contenido, las alertas y el caudal estimado (`data/flows/`) |
 | `error/` | `Failure` (clase sellada) y la política de reintentos (ADR-0011) |
 | `navigation/` | `app_router.dart`, `app_routes.dart` y el *shell* con la barra inferior |
 | `theme/` | Los tokens del estándar: colores, tipografía, espaciado e íconos |
@@ -49,7 +49,7 @@ Proyecto_GuardianesDelRio/
 |---|---|---|
 | `rivers` | Cody | Fichas de los ríos y de los sectores |
 | `map` | Cody | El mapa con Mapbox y la capa de reportes aprobados |
-| `water_quality` | Cody | Eco-Datos: alertas, sensores ("Pronto") y datos del periódico |
+| `water_quality` | Cody | Eco-Datos: el caudal estimado de cada río, las alertas, los sensores y los datos del periódico; y "Los ríos hoy" de Inicio |
 | `reports` | Cody | Crear un reporte, Mis reportes y su historial |
 | `learning` | Josué | Lecciones por zona y su trivia |
 | `games` | Josué | Retos, trivias y minijuegos |

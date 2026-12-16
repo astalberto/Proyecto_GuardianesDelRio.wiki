@@ -52,6 +52,8 @@ Es parte de la **Definición de Hecho**: ninguna pantalla se integra sin cumplir
 
 **Ejemplo real** (enmienda E-08): con el texto al 130 %, las métricas de las fichas partían palabras ("registrada-s"). Ahora `GdrRow` mide si caben y, si no, las **apila** una debajo de otra.
 
+**Otro** (enmienda E-11): en el emulador, con el texto al 130 %, la cabecera cortaba el nombre de la app para que entrara "Gotas XP". Ahora el chip dice "XP" cuando no cabe, y el lector de pantalla sigue diciendo "Gotas XP".
+
 ## Guía de contenido: lenguaje claro con "Saber más"
 
 | Capa | Regla |
@@ -75,6 +77,9 @@ El estándar evoluciona con enmiendas numeradas, igual que las ADR:
 | E-06 | Fotos del contenido, con licencia libre | Propuesta |
 | E-07 | Reportar en el centro y el nuevo árbol de navegación | Propuesta |
 | E-08 | Métricas que se apilan con el texto grande | Propuesta |
+| E-09 | El caudal estimado: tarjeta y gráfico | Propuesta |
+| E-10 | Un río por tarjeta y el peligro en palabras | Propuesta |
+| E-11 | Listas compactas con detalle, los ríos hoy y el avance (reemplaza la retícula de Retos de E-04) | Propuesta |
 
 ## Una app 100 % móvil
 
